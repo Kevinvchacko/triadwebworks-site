@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Second Decoction, a filter coffee bar (concept by Triad Webworks)</title>
+<meta name="description" content="A concept website by Triad Webworks for an invented filter coffee bar: live menu, order ahead for pickup, and opening hours. Second Decoction is not a real business.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#24462C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2324462C'/%3E%3Cpath d='M10 9h12l-1.6 14h-8.8z' fill='%23D9A93F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="concept-bar" role="note">
+  <p>Concept site by <a href="../">Triad Webworks</a>. Second Decoction is an invented café, so orders here are not real.</p>
+</div>
+
+<header class="top">
+  <a class="logo" href="#top" aria-label="Second Decoction home">
+    <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="currentColor"/><path d="M13 11h14l-2 18H15z" fill="#D9A93F"/><path d="M11 29h18" stroke="#D9A93F" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span>Second Decoction</span>
+  </a>
+  <nav class="top-nav" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#how">How we brew</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <button class="cart-btn" type="button" aria-controls="cart" aria-expanded="false" data-open-cart>
+    <span>Your order</span><span class="cart-count" aria-live="polite">0</span>
+  </button>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="status" id="status"><span class="dot"></span><span>Checking hours</span></p>
+    <h1>Filter kaapi, pulled a metre high.</h1>
+    <p class="hero-sub">A small coffee bar off Elliot's Beach Road. Peaberry and chicory, brass davaras, ghee roast till noon. Order ahead and it is waiting at the counter when you walk in.</p>
+    <div class="hero-cta">
+      <a class="btn btn-brass" href="#menu">Order for pickup</a>
+      <a class="btn btn-line" href="#visit">Find us</a>
+    </div>
+    <dl class="hero-facts">
+      <div><dt>Pickup ready in</dt><dd>8 to 12 min</dd></div>
+      <div><dt>First pour</dt><dd>6:30 AM</dd></div>
+      <div><dt>Kaapi from</dt><dd>₹60</dd></div>
+    </dl>
+  </div>
+
+  <div class="hero-art" aria-hidden="true">
+    <svg class="pour" viewBox="0 0 420 520">
+      <defs>
+        <linearGradient id="steel" x1="0" x2="1">
+          <stop offset="0" stop-color="#9AA3A6"/><stop offset=".35" stop-color="#F1F3F2"/><stop offset=".6" stop-color="#C3CACB"/><stop offset="1" stop-color="#7D878A"/>
+        </linearGradient>
+        <linearGradient id="brass" x1="0" x2="1">
+          <stop offset="0" stop-color="#A8771F"/><stop offset=".4" stop-color="#F0C766"/><stop offset=".7" stop-color="#D9A93F"/><stop offset="1" stop-color="#8E6216"/>
+        </linearGradient>
+      </defs>
+      <!-- tumbler held high -->
+      <g class="tumbler">
+        <path d="M150 40h92l-10 108h-72z" fill="url(#steel)"/>
+        <ellipse cx="196" cy="40" rx="46" ry="9" fill="#DCE1E1"/>
+        <ellipse cx="196" cy="40" rx="40" ry="6" fill="#5A3622"/>
+        <path d="M160 148h72" stroke="#7D878A" stroke-width="3"/>
+      </g>
+      <!-- the pull -->
+      <path class="stream" d="M234 150 C 250 240, 236 330, 214 420" fill="none" stroke="#7A4A2C" stroke-width="9" stroke-linecap="round"/>
+      <path class="stream stream-hi" d="M234 150 C 250 240, 236 330, 214 420" fill="none" stroke="#B57A4B" stroke-width="3" stroke-linecap="round"/>
+      <!-- davara -->
+      <g class="davara">
+        <path d="M86 430h268l-22 54H108z" fill="url(#brass)"/>
+        <ellipse cx="220" cy="430" rx="134" ry="20" fill="#F0C766"/>
+        <ellipse cx="220" cy="430" rx="118" ry="14" fill="#6B3F25"/>
+        <ellipse class="foam" cx="220" cy="428" rx="70" ry="7" fill="#E9D3B4"/>
+      </g>
+      <g class="steam" fill="none" stroke="#24462C" stroke-opacity=".28" stroke-width="3" stroke-linecap="round">
+        <path d="M180 396c-10-16 10-24 0-40"/><path d="M262 392c-10-16 10-24 0-40"/>
+      </g>
+    </svg>
+    <p class="art-note">A metre pull cools the kaapi and builds the froth. Ours is closer to 70 cm.</p>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="menu-head">
+    <h2 id="menu-h">Today's menu</h2>
+    <p>Prices include GST. Tap a dish to add it to your order.</p>
+  </div>
+  <div class="filters" role="tablist" aria-label="Menu sections">
+    <button role="tab" aria-selected="true" data-filter="all">Everything</button>
+    <button role="tab" aria-selected="false" data-filter="kaapi">Kaapi</button>
+    <button role="tab" aria-selected="false" data-filter="tiffin">Tiffin</button>
+    <button role="tab" aria-selected="false" data-filter="bakes">Bakes</button>
+  </div>
+  <ul class="dishes" id="dishes"></ul>
+</section>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <h2 id="how-h">How a cup gets made</h2>
+  <ol class="steps">
+    <li><h3>Roast on Mondays</h3><p>Peaberry from a single Chikmagalur estate, roasted dark in small batches in Perungudi.</p></li>
+    <li><h3>Grind, then blend</h3><p>80 parts coffee to 20 parts chicory. The chicory gives the body and the slight bitterness people miss.</p></li>
+    <li><h3>Drip overnight</h3><p>Brass filters run from 4:30 AM, so the first decoction is ready when the shutter goes up.</p></li>
+    <li><h3>Pull and serve</h3><p>Fresh Aavin milk, boiled once, and a pull between tumbler and davara until the froth holds.</p></li>
+  </ol>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="visit-copy">
+    <h2 id="visit-h">Come by</h2>
+    <p class="addr">Second Decoction<br>14, 3rd Avenue (concept address)<br>Besant Nagar, Chennai 600090</p>
+    <table class="hours">
+      <caption class="sr-only">Opening hours</caption>
+      <tbody id="hours"></tbody>
+    </table>
+    <p class="small">Parking on 3rd Avenue after 9 AM. Step-free entrance on the side lane.</p>
+  </div>
+  <div class="map" aria-hidden="true">
+    <svg viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#DCE6D6"/>
+      <path d="M0 250 C 120 230, 260 270, 400 240 V300 H0z" fill="#BFD7E3"/>
+      <path d="M0 238 C 120 218, 260 258, 400 228" fill="none" stroke="#F3E2B8" stroke-width="16"/>
+      <path d="M60 0 V230 M180 0 V230 M300 0 V230 M0 70 H400 M0 150 H400" stroke="#fff" stroke-width="10"/>
+      <circle cx="180" cy="150" r="16" fill="#24462C"/>
+      <circle cx="180" cy="150" r="6" fill="#D9A93F"/>
+      <text x="200" y="135" font-family="Hanken Grotesk, sans-serif" font-size="13" fill="#24462C" font-weight="700">We are here</text>
+      <text x="20" y="276" font-family="Hanken Grotesk, sans-serif" font-size="12" fill="#3B5E6B">Elliot's Beach</text>
+    </svg>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Second Decoction is a concept brand designed and built by <a href="../">Triad Webworks</a>, Chennai, to show a café site with ordering. Any resemblance to a real café is unintended.</p>
+</footer>
+
+<!-- order drawer -->
+<div class="scrim" data-close-cart hidden></div>
+<aside class="cart" id="cart" aria-label="Your order" aria-hidden="true">
+  <div class="cart-head">
+    <h2>Your order</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Close order">✕</button>
+  </div>
+  <div class="cart-body" id="cart-body"></div>
+  <form class="cart-form" id="cart-form" novalidate>
+    <fieldset>
+      <legend>Pickup time</legend>
+      <div class="slots" id="slots"></div>
+    </fieldset>
+    <label>Name for the order<input name="name" autocomplete="given-name" required maxlength="40"></label>
+    <label>Mobile number<input name="phone" inputmode="tel" autocomplete="tel" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 digits"></label>
+    <p class="form-err" id="form-err" role="alert"></p>
+    <div class="cart-total"><span>Total</span><strong id="cart-total">₹0</strong></div>
+    <button class="btn btn-brass btn-wide" type="submit">Place pickup order</button>
+    <p class="small">Pay at the counter by UPI or card.</p>
+  </form>
+  <div class="done" id="done" hidden>
+    <p class="token" id="token"></p>
+    <h3>Order placed</h3>
+    <p id="done-msg"></p>
+    <button class="btn btn-line btn-wide" type="button" data-new-order>Start a new order</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="site.js" defer></script>
+</body>
+</html>

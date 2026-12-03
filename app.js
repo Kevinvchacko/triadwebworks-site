@@ -28,10 +28,9 @@
      These are concept projects, not client work, and are labelled so.
   --------------------------------------------------------------- */
   var CONCEPTS = [
-    // Enable once the concepts branch is merged (it adds /concepts/):
-    // { title: 'Second Decoction', kind: 'Café', url: '/concepts/' },
-    // { title: 'Vaasal', kind: 'Décor studio', url: '/concepts/' },
-    // { title: 'Counter', kind: 'Owner dashboard', url: '/concepts/' }
+    { title: 'Second Decoction', kind: 'Café', url: '/concepts/second-decoction/', img: '/concepts/img/second-decoction.jpg' },
+    { title: 'Vaasal', kind: 'Décor studio', url: '/concepts/vaasal/', img: '/concepts/img/vaasal.jpg' },
+    { title: 'Counter', kind: 'Owner dashboard', url: '/concepts/counter/', img: '/concepts/img/counter.jpg' }
   ];
 
   /* ---------- WhatsApp routing: one founder at random ---------- */

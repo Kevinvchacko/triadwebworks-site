@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vaasal, flower and event decor (concept by Triad Webworks)</title>
+<meta name="description" content="A concept website by Triad Webworks for an invented event decor studio: occasions with from prices, looks, and a booking planner with live date availability. Vaasal is not a real business.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#1B1D45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231B1D45'/%3E%3Cpath d='M8 28V15a8 8 0 0 1 16 0v13' fill='none' stroke='%23F2A007' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="concept-bar" role="note">
+  <p>Concept site by <a href="../">Triad Webworks</a>. Vaasal is an invented decor studio, so bookings here are not real.</p>
+</div>
+
+<header class="top">
+  <a class="logo" href="#top" aria-label="Vaasal home">
+    <svg viewBox="0 0 32 40" width="26" height="32" aria-hidden="true"><path d="M3 38V17a13 13 0 0 1 26 0v21" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9 38V19a7 7 0 0 1 14 0v19" fill="none" stroke="#F2A007" stroke-width="2.4"/></svg>
+    <span>Vaasal</span>
+  </a>
+  <nav class="top-nav" aria-label="Main">
+    <a href="#occasions">Occasions</a>
+    <a href="#looks">Looks</a>
+    <a href="#plan">Plan your event</a>
+  </nav>
+  <a class="btn btn-gold btn-sm" href="#plan">Check a date</a>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <svg class="thoranam" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMin slice" aria-hidden="true" id="thoranam"></svg>
+  <div class="hero-in">
+    <h1>We dress the doorway first.</h1>
+    <p class="hero-sub">Flower and event decor for weddings, nichayathartham, seemantham and housewarmings across Chennai. Fresh marigold and jasmine from Koyambedu every morning, set up by our own crew, and cleared away after.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#plan">Plan your event</a>
+      <a class="btn btn-ghost" href="#looks">See the looks</a>
+    </div>
+  </div>
+  <ul class="proof" aria-label="At a glance">
+    <li><strong>Since 2014</strong><span>in Mylapore</span></li>
+    <li><strong>1,200+</strong><span>events dressed</span></li>
+    <li><strong>4 AM</strong><span>flower pickup on event day</span></li>
+  </ul>
+</section>
+
+<section class="occasions" id="occasions" aria-labelledby="occ-h">
+  <div class="sec-head">
+    <h2 id="occ-h">What we decorate</h2>
+    <p>Every price is a starting point for a standard setup in Chennai city limits. Your quote is fixed in writing before we take an advance.</p>
+  </div>
+  <ul class="occ-list">
+    <li><h3>Wedding mandapam and stage</h3><p>Pillars, ceiling drapes, flower strings, the stage backdrop and the entrance.</p><span class="from">from ₹1,80,000</span></li>
+    <li><h3>Nichayathartham and engagement</h3><p>Stage, seating for elders, a plate-display table and a photo wall.</p><span class="from">from ₹65,000</span></li>
+    <li><h3>Haldi and mehendi</h3><p>Low seating, marigold canopies, swings and brass urli with floating flowers.</p><span class="from">from ₹45,000</span></li>
+    <li><h3>Seemantham and valaikaapu</h3><p>A bangle ceremony seat, jasmine backdrop and traditional kolam.</p><span class="from">from ₹28,000</span></li>
+    <li><h3>Griha pravesam</h3><p>Doorway thoranam, mango leaf strings, kolam and a pooja corner.</p><span class="from">from ₹15,000</span></li>
+    <li><h3>Office Deepavali and Pongal</h3><p>Reception, lobby and cafeteria, set up overnight so work is not disturbed.</p><span class="from">from ₹40,000</span></li>
+  </ul>
+</section>
+
+<section class="looks" id="looks" aria-labelledby="looks-h">
+  <div class="sec-head">
+    <h2 id="looks-h">Four looks to start from</h2>
+    <p>Most families pick one and change the colours. Tap a look to carry it into your plan.</p>
+  </div>
+  <div class="look-grid" id="looks-grid"></div>
+</section>
+
+<section class="plan" id="plan" aria-labelledby="plan-h">
+  <div class="sec-head">
+    <h2 id="plan-h">Plan your event</h2>
+    <p>Five short steps. You will see a price range as you go, and we call you back within a working day.</p>
+  </div>
+
+  <div class="planner">
+    <form class="steps" id="planner" novalidate>
+      <ol class="progress" aria-label="Steps">
+        <li data-p="1" aria-current="step">Occasion</li>
+        <li data-p="2">Date</li>
+        <li data-p="3">Size</li>
+        <li data-p="4">Extras</li>
+        <li data-p="5">Contact</li>
+      </ol>
+
+      <fieldset class="step" data-step="1">
+        <legend>What is the occasion?</legend>
+        <div class="choice-grid" id="occ-choices"></div>
+      </fieldset>
+
+      <fieldset class="step" data-step="2" hidden>
+        <legend>Which date?</legend>
+        <div class="cal">
+          <div class="cal-head">
+            <button type="button" class="cal-nav" data-cal="-1" aria-label="Previous month">‹</button>
+            <p id="cal-title" aria-live="polite"></p>
+            <button type="button" class="cal-nav" data-cal="1" aria-label="Next month">›</button>
+          </div>
+          <div class="cal-grid" id="cal-grid" role="grid"></div>
+          <ul class="cal-key">
+            <li><i class="k-free"></i>Open</li>
+            <li><i class="k-few"></i>Muhurtham day, one crew left</li>
+            <li><i class="k-full"></i>Fully booked</li>
+          </ul>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="3" hidden>
+        <legend>How big is it?</legend>
+        <label class="range">
+          <span>Guests <output id="guests-out">250</output></span>
+          <input type="range" id="guests" min="25" max="1500" step="25" value="250">
+        </label>
+        <p class="sub-legend">Where is it?</p>
+        <div class="choice-row" id="venue-choices">
+          <label><input type="radio" name="venue" value="home" checked><span>At home</span></label>
+          <label><input type="radio" name="venue" value="hall"><span>Marriage hall</span></label>
+          <label><input type="radio" name="venue" value="outdoor"><span>Outdoor or beach</span></label>
+          <label><input type="radio" name="venue" value="office"><span>Office</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="4" hidden>
+        <legend>Anything extra?</legend>
+        <div class="extras" id="extras"></div>
+      </fieldset>
+
+      <fieldset class="step" data-step="5" hidden>
+        <legend>Where do we call you?</legend>
+        <div class="fields">
+          <label>Your name<input name="name" autocomplete="name" required maxlength="60"></label>
+          <label>Mobile number<input name="phone" inputmode="tel" autocomplete="tel" required maxlength="10" placeholder="10 digits"></label>
+          <label>Venue or area<input name="area" maxlength="80" placeholder="For example, Adyar"></label>
+          <label class="wide">Anything we should know<textarea name="notes" rows="3" maxlength="400" placeholder="Colours you like, timings, family traditions"></textarea></label>
+        </div>
+      </fieldset>
+
+      <p class="err" id="err" role="alert"></p>
+      <div class="step-nav">
+        <button type="button" class="btn btn-ghost-dark" id="back" hidden>Back</button>
+        <button type="button" class="btn btn-ink" id="next">Continue</button>
+      </div>
+    </form>
+
+    <aside class="estimate" aria-live="polite">
+      <p class="est-label">Your estimate</p>
+      <p class="est-range" id="est-range">Pick an occasion</p>
+      <dl class="est-lines" id="est-lines"></dl>
+      <p class="est-note">A range, not a quote. Flower prices in Koyambedu can move by 30% in muhurtham weeks.</p>
+    </aside>
+
+    <div class="sent" id="sent" hidden tabindex="-1">
+      <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#F2A007"/><path d="M19 33l9 9 17-19" fill="none" stroke="#1B1D45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Date held for 48 hours</h3>
+      <p id="sent-msg"></p>
+      <button type="button" class="btn btn-ink" id="again">Plan another event</button>
+    </div>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="how-h">
+  <h2 id="how-h">How it runs</h2>
+  <ol class="how-steps">
+    <li><h3>Site visit</h3><p>We measure the hall or your home and take photos of the light at the time of the function.</p></li>
+    <li><h3>Mood board and quote</h3><p>Colours, flowers and a written quote within three days. 30% advance holds the date.</p></li>
+    <li><h3>Event day</h3><p>Flowers picked at 4 AM, setup finished an hour before guests arrive. One lead stays on site.</p></li>
+    <li><h3>Clear away</h3><p>We take everything down the same night, and leftover flowers go to a temple nearby.</p></li>
+  </ol>
+</section>
+
+<section class="faq" aria-labelledby="faq-h">
+  <h2 id="faq-h">Questions families ask</h2>
+  <details><summary>How early should we book for a muhurtham date?</summary><p>Three to four months for weddings in Thai, Panguni, Vaikasi and Avani. Smaller functions can usually be done with two weeks' notice.</p></details>
+  <details><summary>Do you work with the hall's own decorator?</summary><p>Yes. Many halls in Chennai have an in-house team. We coordinate with them, or take over completely where the hall allows outside decorators.</p></details>
+  <details><summary>Can we use artificial flowers to cut cost?</summary><p>For backdrops and ceilings, yes. We keep fresh flowers for anything people touch or see up close, like the entrance, the swing and the bride's seat.</p></details>
+  <details><summary>What if it rains on the day?</summary><p>Every outdoor setup comes with a covered fallback plan agreed at the site visit, at no extra charge.</p></details>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Vaasal is a concept brand designed and built by <a href="../">Triad Webworks</a>, Chennai, to show an event decor site with online booking. Any resemblance to a real studio is unintended.</p>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>
