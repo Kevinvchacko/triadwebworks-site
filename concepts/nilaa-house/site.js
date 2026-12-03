@@ -265,7 +265,7 @@
      ["Dry cake",60,"",0,0,"Dates, carrot, dry fruits or banana"],["Hazelnut chocolate pastry",160,"",1],["Orange crème brûlée",140,"",1],["Brownie",140,"",1],
      ["Brownie sizzler",220,""],["Brownie with vanilla ice cream",180,""],["Tiramisu",180,"",1],["Cheesecake",160,"",1],["Mango cake",160,"",1],
      ["Biscoff cake",160,""],["Choco lava",90,""],["Donut",60,""],["Cupcake",60,""],["Muffin",80,"",0,0,"Red velvet, vanilla or choco"],["Mousse",80,""]]},
-    {t:"Ice cream", i:[["Mango",80,""],["Vanilla",80,""],["Pot kulfi",60,""],["Punjab / Mango kulfi",60,""],["Studio Cafe special ice cream",100,"",1]]},
+    {t:"Ice cream", i:[["Mango",80,""],["Vanilla",80,""],["Pot kulfi",60,""],["Punjab / Mango kulfi",60,""],["Nilaa special ice cream",100,"",1]]},
     {t:"Cookies", cols:["1 pc","100 g","250 g"], i:[
      ["Almond",["20","100","225"],""],["Oats and raisins",["20","100","225"],""],["Peanut butter",["20","100","225"],""],["Choco chip",["20","100","225"],""]]}
    ]},
