@@ -7,6 +7,21 @@
   var $$ = function (s, c) { return [].slice.call((c || doc).querySelectorAll(s)); };
   root.classList.add('js');
 
+  /* ---------- 3D capability: decided up front so layout never jumps ---------- */
+  var FX = window.TRIAD = { ap: 0, step: 0, hero: false, anat: false, mobile: false, low: false };
+  (function () {
+    var conn = navigator.connection || {};
+    if (reduce || conn.saveData) return;
+    var gl = null;
+    try { var t = doc.createElement('canvas'); gl = t.getContext('webgl2') || t.getContext('webgl'); } catch (e) {}
+    if (!gl) return;
+    FX.mobile = matchMedia('(pointer: coarse)').matches || innerWidth < 820;
+    FX.low = (navigator.deviceMemory && navigator.deviceMemory < 4) || (FX.mobile && navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+    FX.anat = true;
+    FX.hero = !FX.low;
+    root.classList.add('fx');
+  })();
+
   /* ---------------------------------------------------------------
      CONCEPT LAB. Add concept sites here; each renders as a card.
      { title, kind, url, img }  (img is optional, 4:3, stored in /img)
@@ -334,6 +349,54 @@
     note.classList.add('ok');
     openWa(L.join('\n'));
   });
+
+  /* ---------- anatomy: scroll progress drives steps (and the 3D, if loaded) ---------- */
+  var anat = $('#process'), aSteps = $$('#anat-steps li'), aBar = $('.anat-bar'), aLive = $('#anat-live');
+  function anatProgress() {
+    if (!FX.anat || !anat) return;
+    var r = anat.getBoundingClientRect(), span = anat.offsetHeight - innerHeight;
+    var p = Math.min(1, Math.max(0, -r.top / (span || 1)));
+    FX.ap = p;
+    var st = Math.min(4, Math.floor(p * 5.6));
+    if (st !== FX.step) {
+      FX.step = st;
+      aSteps.forEach(function (li, i) { li.classList.toggle('on', i === st); });
+    }
+    aBar && aBar.style.setProperty('--ap', p.toFixed(4));
+    aLive && aLive.classList.toggle('on', p > .9);
+  }
+  if (FX.anat) {
+    addEventListener('scroll', function () { requestAnimationFrame(anatProgress); }, { passive: true });
+    addEventListener('resize', anatProgress);
+    anatProgress();
+    // steps are clickable shortcuts in pinned mode
+    aSteps.forEach(function (li, i) {
+      li.style.cursor = 'pointer';
+      li.addEventListener('click', function () {
+        var span = anat.offsetHeight - innerHeight;
+        scrollTo({ top: anat.offsetTop + span * ((i + .5) / 5.6), behavior: 'smooth' });
+      });
+    });
+  }
+
+  /* ---------- load the 3D module after first paint, only where it can run well ---------- */
+  if (FX.anat) {
+    var go = function () { import('./fx.js').catch(function () { root.classList.remove('fx-hero', 'fx-anat'); }); };
+    var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 200); };
+    if (doc.readyState === 'complete') idle(go, { timeout: 1500 });
+    else addEventListener('load', function () { idle(go, { timeout: 1500 }); });
+  }
+
+  /* ---------- magnetic primary buttons (fine pointers) ---------- */
+  if (!reduce && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    $$('.btn-accent.btn-lg, .nav .btn-ink').forEach(function (b) {
+      b.addEventListener('pointermove', function (e) {
+        var r = b.getBoundingClientRect();
+        b.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + 'px,' + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + 'px)';
+      });
+      b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+    });
+  }
 
   /* ---------- scroll reveals ---------- */
   var rv = $$('[data-reveal], .pillar');

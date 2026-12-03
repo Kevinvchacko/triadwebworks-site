@@ -40,6 +40,7 @@
       <span>Triad Webworks</span>
     </a>
     <nav class="nav-links" aria-label="Main">
+      <a href="#process">Process</a>
       <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a href="#security">Security</a>
@@ -56,6 +57,7 @@
 
 <div class="menu" id="menu" hidden>
   <nav aria-label="Mobile">
+    <a href="#process">Process</a>
     <a href="#work">Work</a>
     <a href="#services">Services</a>
     <a href="#security">Security</a>
@@ -70,6 +72,9 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
+  <canvas id="hero-gl" class="hero-gl" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+  <span class="node-tip" id="node-tip" aria-hidden="true"></span>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow"><span class="nodes" aria-hidden="true"><i></i><i></i><i></i></span>Web studio · Chennai</p>
@@ -145,6 +150,37 @@
     <p><span class="strip-n">01</span>Every site gets a security review before it goes live</p>
     <p><span class="strip-n">02</span>You talk to the founders who build it, not an account manager</p>
     <p><span class="strip-n">03</span>Managed Care keeps it updated, patched and fast every month</p>
+  </div>
+</section>
+
+<!-- ============ PROCESS: 3D anatomy ============ -->
+<section class="anat" id="process" aria-labelledby="anat-h">
+  <div class="anat-sticky">
+    <div class="wrap anat-grid">
+      <div class="anat-copy">
+        <p class="eyebrow eyebrow-dark">How it works</p>
+        <h2 class="h2" id="anat-h">Every site we ship,<br><em>layer by layer.</em></h2>
+        <ol class="anat-steps" id="anat-steps">
+          <li class="on" data-i="0"><span class="as-n">01</span><div><h3>Free call, then structure</h3><p>We learn your business and customers, give you a fixed quote, and map every page around one job: getting people to book, buy or call.</p></div></li>
+          <li data-i="1"><span class="as-n">02</span><div><h3>Design you approve</h3><p>You see the real look on real screens before any code is written. Two rounds of changes are built in.</p></div></li>
+          <li data-i="2"><span class="as-n">03</span><div><h3>Clean, fast code</h3><p>Hand-built, mobile-first, with WhatsApp, bookings or Razorpay wired in and tested on real phones.</p></div></li>
+          <li data-i="3"><span class="as-n">04</span><div><h3>Security sealed in</h3><p>HTTPS, security headers, hardened forms and locked-down admin, checked before launch day.</p></div></li>
+          <li data-i="4"><span class="as-n">05</span><div><h3>Care that keeps it alive</h3><p>Updates, backups, fixes and fresh content every month, so the site keeps earning long after launch.</p></div></li>
+        </ol>
+        <div class="anat-bar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="anat-stage" aria-hidden="true">
+        <canvas id="anat-gl"></canvas>
+        <div class="af">
+          <div class="af-l" style="--i:0"><b>Structure</b></div>
+          <div class="af-l" style="--i:1"><b>Design</b></div>
+          <div class="af-l" style="--i:2"><b>Code</b></div>
+          <div class="af-l" style="--i:3"><b>Security</b></div>
+          <div class="af-l" style="--i:4"><b>Care</b></div>
+        </div>
+        <p class="anat-live" id="anat-live">Live.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -333,23 +369,6 @@
   </div>
 </section>
 
-<!-- ============ PROCESS ============ -->
-<section class="process" id="process">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">How it works</p>
-      <h2 class="h2" data-reveal>From first call to live site,<br><em>you always know what's next.</em></h2>
-    </div>
-    <ol class="steps">
-      <li data-reveal><span>01</span><h3>Free call</h3><p>We learn your business, customers and deadline. You get a fixed quote and timeline.</p></li>
-      <li data-reveal><span>02</span><h3>Design</h3><p>You see and approve the look on real screens before we write any code.</p></li>
-      <li data-reveal><span>03</span><h3>Build</h3><p>We develop, wire up WhatsApp, bookings or payments, and test on real phones.</p></li>
-      <li data-reveal><span>04</span><h3>Secure and launch</h3><p>Security review and speed check, then we go live together.</p></li>
-      <li data-reveal><span>05</span><h3>Care</h3><p>We keep it current, patched and fast, so it never becomes your problem.</p></li>
-    </ol>
-  </div>
-</section>
-
 <!-- ============ TEAM ============ -->
 <section class="team" id="team">
   <div class="wrap">
@@ -461,7 +480,7 @@
       </div>
       <nav aria-label="Footer">
         <h2>Explore</h2>
-        <ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#team">Team</a></li><li><a href="#faq">FAQ</a></li></ul>
+        <ul><li><a href="#process">Process</a></li><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#team">Team</a></li><li><a href="#faq">FAQ</a></li></ul>
       </nav>
       <nav aria-label="Services in Chennai">
         <h2>Services in Chennai</h2>
