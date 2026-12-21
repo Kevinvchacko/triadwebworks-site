@@ -1,0 +1,32 @@
+name: Notify search engines (IndexNow)
+
+# After every change to the live site, tell Bing, Yandex, Seznam, Naver and
+# other IndexNow engines to recrawl every page listed in sitemap.xml.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 90
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          set -euo pipefail
+          HOST=www.triadwebworks.in
+          KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's#<loc>##' -e 's#</loc>##' | grep "^https://$HOST/" | jq -R . | jq -s .)
+          echo "Submitting: $URLS"
+          BODY=$(jq -n --arg host "$HOST" --arg key "$KEY" --arg loc "https://$HOST/$KEY.txt" --argjson urls "$URLS" \
+            '{host:$host,key:$key,keyLocation:$loc,urlList:$urls}')
+          CODE=$(curl -s -o resp.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$BODY")
+          echo "IndexNow responded $CODE"; cat resp.txt || true
+          case "$CODE" in 200|202) ;; *) exit 1 ;; esac
